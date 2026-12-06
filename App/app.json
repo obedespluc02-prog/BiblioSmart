@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "bibliosmart-mobile",
+    "slug": "bibliosmart-mobile",
+    "version": "1.0.0",
+    "scheme": "bibliosmart",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.bibliosmart.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BiblioSmart necesita acceso a tus fotos para adjuntar una imagen a un libro.",
+          "cameraPermission": "BiblioSmart necesita la cámara para tomar la foto de un libro.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-image",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "BiblioSmart usa la cámara para escanear el código de barras ISBN del libro."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6924e5a1-e28c-4134-8839-49a8fc2798a4"
+      }
+    }
+  }
+}
